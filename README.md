@@ -35,14 +35,14 @@ This project was developed by the following team members:
 
 | No. | Group Member Name | Roll Number |
 |---|---|---|
-| 1 | [Eisha Kiran] | [F23BARIN1M01106]|
-| 2 | [Muhammad Ahmad] | [F23BARIN1M01105] |
-| 3 | [Muhammad Mehmood Ayaz] | [F23BARIN1M01085] |
-| 4 | [Muhammad Mudassir] | [F23BARIN1M169] |
-| 5 | [Sar Buland Ali] | [F23BARIN1M01109] |
-| 6 | [Zahra Batool] | [F23BARIN1M01078] |
+| 1 | Muhammad Mudassir | F23BARIN1M169 |
+| 2 | Zahra Batool | F23BARIN1M01078 |
+| 3 | Muhammad Mehmood Ayaz | F23BARIN1M01085 |
+| 4 | Muhammad Ahmad | F23BARIN1M01105 |
+| 5 | Eisha Kiran | F23BARIN1M01106 |
+| 6 | Sar Buland Ali | F23BARIN1M01109 |
 
-**Project Supervisor:** [Muzammil Ur Rehman]
+**Project Supervisor:** (Muzammil Ur Rehman)
 
 **Department:** Department of Artificial Intelligence
 
