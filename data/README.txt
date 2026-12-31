@@ -1,0 +1,1 @@
+SQLite scan history is created automatically here. Upload real historical sales CSV in the Sales Forecasting tab.\n
