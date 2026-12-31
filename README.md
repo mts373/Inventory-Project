@@ -35,7 +35,7 @@ This project was developed by the following team members:
 
 | No. | Group Member Name | Roll Number |
 |---|---|---|
-| 1 | Muhammad Mudassir | F23BARIN1M1069 |
+| 1 | Muhammad Mudassir | F23BARIN1M01069 |
 | 2 | Zahra Batool | F23BARIN1M01078 |
 | 3 | Muhammad Mehmood Ayaz | F23BARIN1M01085 |
 | 4 | Muhammad Ahmad | F23BARIN1M01105 |
